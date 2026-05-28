@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-luxury-black: #0B0B0B;
+  --color-luxury-charcoal: #1A1A1A;
+  --color-luxury-white: #F5F2ED;
+  --color-luxury-sand: #D8C3A5;
+  --color-luxury-gold: #C8A96B;
+  
+  --font-sans: "Inter", "Open Sans", sans-serif;
+  --font-display: "Montserrat", "Poppins", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-luxury-black);
+    color: var(--color-luxury-white);
+    font-family: var(--font-sans);
+  }
+  
+  /* Smooth Scrollbar for Chrome, Safari and Opera */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0B0B0B;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2A2A2A;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C8A96B;
+  }
+}
+
+.glass-premium {
+  background: rgba(26, 26, 26, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(200, 169, 107, 0.1);
+}
+
+.glass-nav {
+  background: rgba(11, 11, 11, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(200, 169, 107, 0.08);
+}
+

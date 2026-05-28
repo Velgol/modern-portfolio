@@ -1,0 +1,6 @@
+{
+  "name": "ARK Decor Studio",
+  "description": "Premium Luxury Interior Design & Execution Services",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
